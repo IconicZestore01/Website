@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "zeson-card"
+  },
+  "targets": {
+    "zeson-card": {
+      "hosting": {
+        "zeson-weather": [
+          "zeson-weather"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

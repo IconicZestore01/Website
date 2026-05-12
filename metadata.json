@@ -1,0 +1,12 @@
+{
+  "name": "Zeson Weather",
+  "description": "A premium, glassmorphic weather application with real-time tracking, AI insights, and beautiful animations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Weather Forecasting",
+    "Geocoding",
+    "AI Weather Insights"
+  ]
+}
